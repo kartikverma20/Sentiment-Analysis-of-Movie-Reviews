@@ -1,7 +1,5 @@
 **Movie Review Sentiment Analysis**
-A web application that predicts the sentiment of movie reviews as Positive or Negative using Natural Language Processing (NLP) and machine learning.
-
-here is the demo link - 
+A web application that predicts the sentiment of movie reviews as Positive or Negative using Natural Language Processing (NLP) and machine learning 
 
 **Features**
 Preprocesses text by removing stopwords, punctuation, numbers, and applies stemming.
